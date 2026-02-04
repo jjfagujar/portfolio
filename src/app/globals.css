@@ -1,81 +1,81 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
+@import "tailwindcss";
+@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
-
+ 
 html {
   scroll-behavior: smooth;
 }
-
+ 
 :root {
-  --background: #f5f3ed;
-  --foreground: #2d2d2d;
-  --card: #ffffff;
-  --card-foreground: #2d2d2d;
-  --popover: #ffffff;
-  --popover-foreground: #2d2d2d;
-  --primary: #cdde38;
-  --primary-foreground: #000000;
-  --secondary: #e5d080;
-  --secondary-foreground: #2d2d2d;
-  --muted: #99a55a;
-  --muted-foreground: #5a5a5a;
-  --accent: #000000;
-  --accent-foreground: #cdde38;
-  --destructive: #dc2626;
-  --destructive-foreground: #ffffff;
-  --border: #d4cfc0;
-  --input: #ffffff;
-  --ring: #cdde38;
+  --background: #f5f3ed; /* Existing custom color preserved */
+  --foreground: #2d2d2d; /* Existing custom color preserved */
+  --card: #ffffff; /* Existing custom color preserved */
+  --card-foreground: #2d2d2d; /* Existing custom color preserved */
+  --popover: #ffffff; /* Existing custom color preserved */
+  --popover-foreground: #2d2d2d; /* Existing custom color preserved */
+  --primary: #cdde38; /* Existing custom color preserved */
+  --primary-foreground: #000000; /* Existing custom color preserved */
+  --secondary: #e5d080; /* Existing custom color preserved */
+  --secondary-foreground: #2d2d2d; /* Existing custom color preserved */
+  --muted: #99a55a; /* Existing custom color preserved */
+  --muted-foreground: #5a5a5a; /* Existing custom color preserved */
+  --accent: #000000; /* Existing custom color preserved */
+  --accent-foreground: #cdde38; /* Existing custom color preserved */
+  --destructive: #dc2626; /* Existing custom color preserved */
+  --destructive-foreground: #ffffff; /* Existing custom color preserved */
+  --border: #d4cfc0; /* Existing custom color preserved */
+  --input: #ffffff; /* Existing custom color preserved */
+  --ring: #cdde38; /* Existing custom color preserved */
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --sidebar: oklch(0.985 0 0); /* Existing custom color preserved */
+  --sidebar-foreground: oklch(0.145 0 0); /* Existing custom color preserved */
+  --sidebar-primary: oklch(0.205 0 0); /* Existing custom color preserved */
+  --sidebar-primary-foreground: oklch(0.985 0 0); /* Existing custom color preserved */
+  --sidebar-accent: oklch(0.97 0 0); /* Existing custom color preserved */
+  --sidebar-accent-foreground: oklch(0.205 0 0); /* Existing custom color preserved */
+  --sidebar-border: oklch(0.922 0 0); /* Existing custom color preserved */
+  --sidebar-ring: oklch(0.708 0 0); /* Existing custom color preserved */
 }
 
 .dark {
-  --background: #1a1a1a;
-  --foreground: #e8e6e0;
-  --card: #2d2d2d;
-  --card-foreground: #e8e6e0;
-  --popover: #2d2d2d;
-  --popover-foreground: #e8e6e0;
-  --primary: #cdde38;
-  --primary-foreground: #000000;
-  --secondary: #8c683b;
-  --secondary-foreground: #e8e6e0;
-  --muted: #736731;
-  --muted-foreground: #a0a0a0;
-  --accent: #000000;
-  --accent-foreground: #cdde38;
-  --destructive: #ef4444;
-  --destructive-foreground: #ffffff;
-  --border: #3d3d3d;
-  --input: #2d2d2d;
-  --ring: #cdde38;
+  --background: #1a1a1a; /* Existing custom color preserved */
+  --foreground: #e8e6e0; /* Existing custom color preserved */
+  --card: #2d2d2d; /* Existing custom color preserved */
+  --card-foreground: #e8e6e0; /* Existing custom color preserved */
+  --popover: #2d2d2d; /* Existing custom color preserved */
+  --popover-foreground: #e8e6e0; /* Existing custom color preserved */
+  --primary: #cdde38; /* Existing custom color preserved */
+  --primary-foreground: #000000; /* Existing custom color preserved */
+  --secondary: #8c683b; /* Existing custom color preserved */
+  --secondary-foreground: #e8e6e0; /* Existing custom color preserved */
+  --muted: #736731; /* Existing custom color preserved */
+  --muted-foreground: #a0a0a0; /* Existing custom color preserved */
+  --accent: #000000; /* Existing custom color preserved */
+  --accent-foreground: #cdde38; /* Existing custom color preserved */
+  --destructive: #ef4444; /* Existing custom color preserved */
+  --destructive-foreground: #ffffff; /* Existing custom color preserved */
+  --border: #3d3d3d; /* Existing custom color preserved */
+  --input: #2d2d2d; /* Existing custom color preserved */
+  --ring: #cdde38; /* Existing custom color preserved */
   --chart-1: oklch(0.488 0.243 264.376);
   --chart-2: oklch(0.696 0.17 162.48);
   --chart-3: oklch(0.769 0.188 70.08);
   --chart-4: oklch(0.627 0.265 303.9);
   --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --sidebar: oklch(0.205 0 0); /* Existing custom color preserved */
+  --sidebar-foreground: oklch(0.985 0 0); /* Existing custom color preserved */
+  --sidebar-primary: oklch(0.488 0.243 264.376); /* Existing custom color preserved */
+  --sidebar-primary-foreground: oklch(0.985 0 0); /* Existing custom color preserved */
+  --sidebar-accent: oklch(0.269 0 0); /* Existing custom color preserved */
+  --sidebar-accent-foreground: oklch(0.985 0 0); /* Existing custom color preserved */
+  --sidebar-border: oklch(0.269 0 0); /* Existing custom color preserved */
+  --sidebar-ring: oklch(0.439 0 0); /* Existing custom color preserved */
 }
 
 @theme inline {

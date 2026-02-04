@@ -5,24 +5,44 @@ import { useState } from "react"
 
 const projects = [
   {
-    title: "ITC project",
+    title: "final",
     description:
-      "A comprehensive project developed as part of Information Technology and Competencies coursework, demonstrating full-stack development capabilities.",
-    tags: ["JavaScript", "React", "CSS", "Database Design"],
-    link: "https://github.com/jjfagujar",
-    github: "https://github.com/jjfagujar",
-    image: "/placeholder-project-1.jpg",
+      "A comprehensive JavaScript project showcasing core development skills and practical implementation of web technologies. Demonstrates proficiency in frontend and backend integration.",
+    tags: ["JavaScript", "TypeScript", "CSS", "HTML"],
+    link: "https://github.com/jjfagujar/final",
+    github: "https://github.com/jjfagujar/final",
+    image: "/projects/final.jpg",
+    featured: true,
+  },
+  {
+    title: "Portfolio Website",
+    description:
+      "A modern, responsive portfolio website built with Next.js and Tailwind CSS. Features smooth animations, dark mode toggle, and optimized for all devices with seamless navigation.",
+    tags: ["Next.js", "Tailwind CSS", "TypeScript"],
+    link: "https://github.com/jjfagujar/portfolio",
+    github: "https://github.com/jjfagujar/portfolio",
+    image: "/projects/portfolio.jpg",
     featured: true,
   },
   {
     title: "Color Palette Generator",
     description:
-      "An open-source tool that generates beautiful, harmonious color palettes for design projects. Features multiple generation algorithms and export options.",
-    tags: ["JavaScript", "React", "CSS", "Web Design"],
+      "An open-source collaboration project that generates beautiful, harmonious color palettes for design projects. Features multiple generation algorithms and export capabilities.",
+    tags: ["JavaScript", "TypeScript", "CSS", "Web Design"],
     link: "https://github.com/JhohnEstrella/Color-Palette-Generator",
     github: "https://github.com/JhohnEstrella/Color-Palette-Generator",
-    image: "/placeholder-project-2.jpg",
-    featured: true,
+    image: "/projects/color-palette.jpg",
+    featured: false,
+  },
+  {
+    title: "jjfagujar",
+    description:
+      "Personal GitHub profile repository containing documentation, bio information, and links to all projects and repositories.",
+    tags: ["GitHub", "Documentation", "Profile"],
+    link: "https://github.com/jjfagujar/jjfagujar",
+    github: "https://github.com/jjfagujar/jjfagujar",
+    image: "/projects/github-profile.jpg",
+    featured: false,
   },
 ]
 
